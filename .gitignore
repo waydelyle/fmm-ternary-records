@@ -1,0 +1,12 @@
+# Compiled binaries
+solver/fmm_flip
+verification/dense_verify
+*.o
+*.out
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS metadata
+.DS_Store
